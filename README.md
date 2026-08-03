@@ -21,6 +21,7 @@ h3 align="left">Hey, I'm Sai Praneeth 👋🛡️</h3>
 | **CVE-2026-13609** | Frontend Admin by DynamiApps | Unauthenticated Stored XSS (decode-after-sanitize) | `8.8` 🟠 | [🔗](https://wpscan.com/vulnerability/836bc6cd-42f0-4cd9-bb4c-ce5b0ff0d84b/) |
 | **CVE-2026-15210** | Login/Signup with Phone Number | Unauthenticated Account Takeover (OTP brute-force, no lockout) | `8.1` 🟠 | [🔗](https://www.cve.org/CVERecord?id=CVE-2026-15210) |
 | **CVE-2026-13611** | KiviCare EHR | Unauth. Sensitive-Data Disclosure & Payment "mark-paid" Bypass | `7.5` 🟠 | [🔗](https://www.cve.org/CVERecord?id=CVE-2026-13611) |
+
 *Each found through hands-on source review + PoC development, reported via coordinated disclosure (Wordfence / WPScan).*
 
 ---
