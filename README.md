@@ -7,7 +7,7 @@
 [![CVEs](https://img.shields.io/badge/Assigned_CVEs-9-critical?style=for-the-badge&logo=hackthebox&logoColor=white)](#-security-research--assigned-cves)
 
 - 🔭 Focused on **application security · offensive security / pentest · AI/LLM red teaming · cloud security**
-- 🛡️ **8 assigned CVEs** across authentication, access-control, and injection classes
+- 🛡️ **9 assigned CVEs** across authentication, access-control, and injection classes
 - 📜 AWS Certified Security - Specialty · CompTIA Security+ · CEH v12 · HTB AI Red Teamer
 
 ---
