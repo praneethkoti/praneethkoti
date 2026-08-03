@@ -16,8 +16,8 @@
 
 | CVE | Vulnerability | CWE | CVSS | Advisory |
 |-----|---------------|-----|:----:|:--------:|
-| **CVE-2026-13610** | KiviCare EHR | Unauthenticated Privilege Escalation to Administrator | `9.8` 🔴 | [🔗](https://www.cve.org/CVERecord?id=CVE-2026-13610) |
 | **CVE-2026-15206** | SMS Alert for WooCommerce | Unauthenticated Account Takeover (unbound OTP-verification flag) | `9.8` 🔴 | [🔗](https://wpscan.com/vulnerability/d0bb4c41-392a-4209-9e44-93dbf3898417/) |
+| **CVE-2026-13610** | KiviCare EHR | Unauthenticated Privilege Escalation to Administrator | `9.8` 🔴 | [🔗](https://www.cve.org/CVERecord?id=CVE-2026-13610) |
 | **CVE-2026-13609** | Frontend Admin by DynamiApps | Unauthenticated Stored XSS (decode-after-sanitize) | `8.8` 🟠 | [🔗](https://wpscan.com/vulnerability/836bc6cd-42f0-4cd9-bb4c-ce5b0ff0d84b/) |
 | **CVE-2026-15210** | Login/Signup with Phone Number | Unauthenticated Account Takeover (OTP brute-force, no lockout) | `8.1` 🟠 | [🔗](https://www.cve.org/CVERecord?id=CVE-2026-15210) |
 | **CVE-2026-13611** | KiviCare EHR | Unauth. Sensitive-Data Disclosure & Payment "mark-paid" Bypass | `7.5` 🟠 | [🔗](https://www.cve.org/CVERecord?id=CVE-2026-13611) |
