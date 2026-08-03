@@ -1,4 +1,4 @@
-h3 align="left">Hey, I'm Sai Praneeth 👋🛡️</h3>
+<h3 align="left">Hey, I'm Sai Praneeth 👋🛡️</h3>
 
 **Application & Offensive Security Engineer** — AppSec, penetration testing, and AI/LLM red teaming. Independent vulnerability researcher with **8 assigned CVEs** (CVSS up to 9.8) via coordinated disclosure. M.Eng in Cybersecurity @ University of Maryland.
 
