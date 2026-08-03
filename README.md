@@ -4,7 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/praneeth-koti)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:praneeth01koti@gmail.com)
-[![CVEs](https://img.shields.io/badge/Assigned_CVEs-8-critical?style=for-the-badge&logo=hackthebox&logoColor=white)](#-security-research--assigned-cves)
+[![CVEs](https://img.shields.io/badge/Assigned_CVEs-9-critical?style=for-the-badge&logo=hackthebox&logoColor=white)](#-security-research--assigned-cves)
 
 - 🔭 Focused on **application security · offensive security / pentest · AI/LLM red teaming · cloud security**
 - 🛡️ **8 assigned CVEs** across authentication, access-control, and injection classes
