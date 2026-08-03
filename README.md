@@ -1,18 +1,18 @@
 <h3 align="left">Hey, I'm Sai Praneeth 👋🛡️</h3>
 
-**Application & Offensive Security Engineer** — AppSec, penetration testing, and AI/LLM red teaming. Independent vulnerability researcher with **8 assigned CVEs** (CVSS up to 9.8) via coordinated disclosure. M.Eng in Cybersecurity @ University of Maryland.
+**Application & Offensive Security Engineer** - AppSec, penetration testing, and AI/LLM red teaming. Independent vulnerability researcher with **9 assigned CVEs** (CVSS up to 9.8) via coordinated disclosure. M.Eng in Cybersecurity @ University of Maryland.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/praneeth-koti)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:praneeth01koti@gmail.com)
 [![CVEs](https://img.shields.io/badge/Assigned_CVEs-8-critical?style=for-the-badge&logo=hackthebox&logoColor=white)](#-security-research--assigned-cves)
 
 - 🔭 Focused on **application security · offensive security / pentest · AI/LLM red teaming · cloud security**
-- 🛡️ **9 assigned CVEs** across authentication, access-control, and injection classes
-- 📜 AWS Certified Security – Specialty · CompTIA Security+ · CEH v12 · HTB AI Red Teamer
+- 🛡️ **8 assigned CVEs** across authentication, access-control, and injection classes
+- 📜 AWS Certified Security - Specialty · CompTIA Security+ · CEH v12 · HTB AI Red Teamer
 
 ---
 
-### 🛡️ Security Research — Assigned CVEs
+### 🛡️ Security Research - Assigned CVEs
 
 | CVE | Vulnerability | CWE | CVSS | Advisory |
 |-----|---------------|-----|:----:|:--------:|
@@ -28,23 +28,23 @@
 
 ### 🏢 Experience
 
-**HP Inc. (Hewlett-Packard)** — *Cybersecurity Engineer* · Aug 2022 – Aug 2024
+**HP Inc. (Hewlett-Packard)** - *Cybersecurity Engineer* · Aug 2022 - Aug 2024
 Hands-on secure code review (OWASP Code Review Guide 2.0), penetration testing across web / network / mobile / cloud, adversarial AI red teaming of AI/ML-integrated product features, and container & Kubernetes security assessments.
 
-**HP Inc. (Hewlett-Packard)** — *Security Engineer Intern* · Feb 2022 – Jul 2022
-Product Security Response Team — triaged, reproduced, and validated reported vulnerabilities in isolated environments and supported remediation.
+**HP Inc. (Hewlett-Packard)** - *Security Engineer Intern* · Feb 2022 - Jul 2022
+Product Security Response Team: triaged, reproduced, and validated reported vulnerabilities in isolated environments and supported remediation.
 
-**Indian Servers** — *Penetration Tester Intern* · Aug 2021 – Jan 2022
-Web application penetration testing — discovered and reported auth bypass, SQLi, XSS, RCE, and IDOR findings.
+**Indian Servers** - *Penetration Tester Intern* · Aug 2021 - Jan 2022
+Web application penetration testing: discovered and reported auth bypass, SQLi, XSS, RCE, and IDOR findings.
 
 ---
 
-### 🧑‍🏫 Graduate Security Assistant — Teaching & Security Labs
+### 🧑‍🏫 Graduate Security Assistant - Teaching & Security Labs
 
-**University of Maryland, College Park** — *Graduate Security Assistant · INST346 (Technologies, Infrastructure & Architecture)* · Sept 2024 – May 2026
-- Mentored **500+ students** and designed/led hands-on **offensive security labs**: man-in-the-middle via ARP spoofing (arpspoof/dsniff) with live credential capture in Wireshark, SSH brute-forcing (Medusa/rockyou), and multi-stage recon → exploitation → credential-cracking kill-chains.
-- Authored original **Capture-the-Flag (CTF) challenges** (nmap recon → exploitation → flag capture) and paired every offensive lab with a defender's response (VLAN segmentation, firewall ACLs, hardened remote administration).
-- Built and administered an attackable enterprise **"mini-Internet" range** — 6 edge routers, L2/L3 switching, VLANs, OSPFv2/v3 & BGPv4, TrueNAS/RAID-1 server hosting VMs — and authored a 44-page configuration/runbook standardizing its build.
+**University of Maryland, College Park** - *Graduate Security Assistant · INST346 (Technologies, Infrastructure & Architecture)* · Sept 2024 - May 2026
+- Mentored **500+ students** and designed/led hands-on **offensive security labs**: man-in-the-middle via ARP spoofing (arpspoof/dsniff) with live credential capture in Wireshark, SSH brute-forcing (Medusa/rockyou), and multi-stage recon to exploitation to credential-cracking kill-chains.
+- Authored original **Capture-the-Flag (CTF) challenges** (nmap recon to exploitation to flag capture) and paired every offensive lab with a defender's response (VLAN segmentation, firewall ACLs, hardened remote administration).
+- Built and administered an attackable enterprise **"mini-Internet" range** (6 edge routers, L2/L3 switching, VLANs, OSPFv2/v3 & BGPv4, TrueNAS/RAID-1 server hosting VMs) and authored a 44-page configuration/runbook standardizing its build.
 
 ---
 
@@ -84,7 +84,7 @@ Web application penetration testing — discovered and reported auth bypass, SQL
 
 ### 🎓 Education
 
-**University of Maryland, College Park** — M.Eng, Cybersecurity · Aug 2024 – May 2026
+**University of Maryland, College Park** - M.Eng, Cybersecurity · Aug 2024 - May 2026
 
 ---
 
